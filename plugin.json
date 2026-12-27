@@ -1,0 +1,7 @@
+{
+  "name": "terminalwake",
+  "version": "0.3.0-beta.1",
+  "title": "Terminal Wake",
+  "description": "Resume a session when a dedicated terminal finishes.",
+  "requires": ["pi.environments", "pi.harness", "pi.sessions", "pi.terminals"]
+}
